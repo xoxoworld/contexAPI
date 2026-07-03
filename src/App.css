@@ -1,0 +1,10 @@
+div{
+  border:5px solid #3498db;
+  margin: 10px;
+  color:#3498db;
+  padding: 10px;
+}
+h1,h2,h3{
+  font-size:1.2em;
+  margin: 0;
+}
